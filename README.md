@@ -1,4 +1,5 @@
 # 💫 About Me:
+Hey! Saniya this side 
 I'm currently working on S@FNOVA – Smart Student Safety & Attendance System<br>I'm looking to collaborate on AI, Machine Learning & IoT projects<br>I'm looking for help with AI and Edge Computing<br>I'm currently learning Python, DSA, AI & Edge Computing<br>Ask me about Python, IoT, ESP8266 & S@FNOVA<br>Fun fact: I love turning innovative ideas into real-world projects!
 
 
